@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Roshni Nagraj | Portfolio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{font-family:'Roboto',sans-serif;background:#f0f2f8;color:#333;}
+
+  /* Hero Section */
+  .hero{
+    background: linear-gradient(135deg,#6a11cb,#2575fc);
+    color:white;text-align:center;padding:100px 20px 80px;position:relative;overflow:hidden;
+  }
+  .hero::before{
+    content:'';position:absolute;width:300px;height:300px;background:rgba(255,255,255,0.1);border-radius:50%;top:-50px;left:-50px;animation:float 6s ease-in-out infinite;
+  }
+  @keyframes float{
+    0%,100%{transform:translateY(0) rotate(0deg);}
+    50%{transform:translateY(20px) rotate(45deg);}
+  }
+  .hero img{width:160px;height:160px;border-radius:50%;border:4px solid white;object-fit:cover;margin-bottom:20px;transition:transform 0.5s;}
+  .hero img:hover{transform:scale(1.1);}
+  .hero h1{font-family:'Montserrat',sans-serif;font-size:44px;margin:20px 0 10px;}
+  .hero p{font-size:20px;margin-bottom:30px;opacity:0.9;}
+  .hero .btn{
+    background:linear-gradient(90deg,#ff512f,#dd2476);padding:14px 30px;border-radius:50px;font-weight:bold;text-decoration:none;color:white;transition:all 0.3s;
+  }
+  .hero .btn:hover{
+    background:linear-gradient(90deg,#dd2476,#ff512f);
+    transform:translateY(-5px) scale(1.05);
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+  }
+
+  /* Sections */
+  .section{max-width:1000px;margin:50px auto;padding:0 20px;}
+  .section h2{font-family:'Montserrat',sans-serif;color:#6a11cb;font-size:28px;margin-bottom:20px;position:relative;}
+  .section h2::after{content:'';width:60px;height:4px;background:#ff512f;display:block;margin-top:6px;border-radius:2px;}
+
+  /* About */
+  .about p{font-size:16px;line-height:1.7;}
+
+  /* Skills */
+  .skills{display:flex;flex-wrap:wrap;gap:20px;}
+  .skill{flex:1 1 200px;background:#fff;padding:20px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.08);text-align:center;transition:transform 0.3s;}
+  .skill:hover{transform:translateY(-5px);}
+  .skill i{font-size:36px;color:#6a11cb;margin-bottom:10px;}
+  .skill h3{margin-bottom:10px;color:#6a11cb;}
+  .skill .progress-bar{height:8px;background:#eee;border-radius:4px;margin-top:8px;overflow:hidden;}
+  .skill .progress{height:100%;background:linear-gradient(90deg,#ff512f,#dd2476);border-radius:4px;}
+
+  /* Services */
+  .services{display:flex;flex-wrap:wrap;gap:20px;}
+  .service{flex:1 1 250px;background:#fff;padding:25px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.1);text-align:center;transition:transform 0.3s;}
+  .service:hover{transform:translateY(-5px);}
+  .service i{font-size:36px;color:#ff512f;margin-bottom:10px;}
+  .service h3{color:#6a11cb;margin-bottom:10px;}
+  .service p{font-size:14px;color:#555;}
+
+  /* Projects */
+  .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+  .project-card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 5px 15px rgba(0,0,0,0.1);text-align:center;transition:transform 0.3s,box-shadow 0.3s;position:relative;}
+  .project-card img{width:100%;height:150px;object-fit:cover;transition:transform 0.4s;}
+  .project-card:hover img{transform:scale(1.05);}
+  .project-card h3{margin:10px 0 5px;color:#6a11cb;}
+  .project-card p{font-size:14px;color:#555;padding:0 10px 10px;}
+  .project-card .btn{margin-bottom:15px;}
+
+  /* Contact */
+  .contact{text-align:center;}
+  .contact p{margin-bottom:10px;}
+
+  /* Footer */
+  .footer{background:linear-gradient(135deg,#6a11cb,#2575fc);color:white;text-align:center;padding:20px;margin-top:50px;font-size:14px;border-top:2px solid #ff512f;}
+
+  @media(max-width:768px){
+    .skills,.services{flex-direction:column;}
+  }
+</style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <div class="hero">
+    <img src="photo.jpg" alt="Roshni Nagraj">
+    <h1>Roshni Nagraj</h1>
+    <p>Aspiring Web Developer | HTML • CSS • WordPress</p>
+    <a href="https://wa.me/919370414106" class="btn" target="_blank">Hire Me on WhatsApp</a>
+  </div>
+
+  <!-- About Me -->
+  <div class="section about">
+    <h2>About Me</h2>
+    <p>
+      I am Roshni Nagraj, a passionate web developer who creates clean, professional, and vibrant websites.
+      My goal is to help clients present their business confidently online with modern design.
+    </p>
+  </div>
+
+  <!-- Skills -->
+  <div class="section skills-section">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">
+        <i class="fas fa-code"></i>
+        <h3>HTML</h3>
+        <div class="progress-bar"><div class="progress" style="width:90%"></div></div>
+      </div>
+      <div class="skill">
+        <i class="fas fa-paint-brush"></i>
+        <h3>CSS</h3>
+        <div class="progress-bar"><div class="progress" style="width:85%"></div></div>
+      </div>
+      <div class="skill">
+        <i class="fab fa-wordpress"></i>
+        <h3>WordPress</h3>
+        <div class="progress-bar"><div class="progress" style="width:80%"></div></div>
+      </div>
+      <div class="skill">
+        <i class="fas fa-mobile-alt"></i>
+        <h3>Responsive Design</h3>
+        <div class="progress-bar"><div class="progress" style="width:75%"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <div class="section services-section">
+    <h2>Services</h2>
+    <div class="services">
+      <div class="service">
+        <i class="fas fa-user"></i>
+        <h3>Portfolio Websites</h3>
+        <p>Personal websites to showcase your work</p>
+      </div>
+      <div class="service">
+        <i class="fas fa-briefcase"></i>
+        <h3>Business Websites</h3>
+        <p>Simple websites for small businesses</p>
+      </div>
+      <div class="service">
+        <i class="fas fa-paper-plane"></i>
+        <h3>Landing Pages</h3>
+        <p>Custom pages for promotions or products</p>
+      </div>
+      <div class="service">
+        <i class="fas fa-edit"></i>
+        <h3>Website Updates</h3>
+        <p>Editing and updating existing websites</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Projects -->
+  <div class="section projects-section">
+    <h2>My Work</h2>
+    <div class="projects">
+      <div class="project-card">
+        <img src="project1.jpg" alt="Project 1">
+        <h3>Portfolio Website</h3>
+        <p>Clean and modern portfolio built with HTML & CSS.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+      <div class="project-card">
+        <img src="project2.jpg" alt="Project 2">
+        <h3>Business Website</h3>
+        <p>Simple business website created using WordPress.</p>
+        <a href="#" class="btn">View Project</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact -->
+  <div class="section contact">
+    <h2>Contact Me</h2>
+    <p>Email: nagrajroshni@gmail.com</p>
+    <p>Phone: 9370414106</p>
+    <a href="https://wa.me/919370414106" class="btn" target="_blank">Hire Me on WhatsApp</a>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    © 2026 Roshni Nagraj | All Rights Reserved
+  </div>
+
+</body>
+</html>
